@@ -1,5 +1,5 @@
 A devboard based around the Rockchip RK3562.
-
+Specifically made to use DDR3 SODIMM format memory.
 
 # References
 - https://rockchip.fr/RK3562%20datasheet%20V2.1.pdf
